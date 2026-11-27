@@ -56,8 +56,9 @@
     --card-foreground: oklch(0.145 0 0);
     --popover: oklch(1 0 0);
     --popover-foreground: oklch(0.145 0 0);
-    --primary: oklch(0.488 0.243 264.376);
-    --primary-foreground: oklch(0.97 0.014 254.604);
+    /* Nimbus: Halo "Lagoon" accent (mid stop #0b4a66) */
+    --primary: oklch(0.386 0.076 233.971); /* #0b4a66 */
+    --primary-foreground: oklch(1 0 0);
     --secondary: oklch(0.967 0.001 286.375);
     --secondary-foreground: oklch(0.21 0.006 285.885);
     --muted: oklch(0.97 0 0);
@@ -93,8 +94,8 @@
     --radius: 0.625rem;
     --sidebar: oklch(0.985 0 0);
     --sidebar-foreground: oklch(0.145 0 0);
-    --sidebar-primary: oklch(0.546 0.245 262.881);
-    --sidebar-primary-foreground: oklch(0.97 0.014 254.604);
+    --sidebar-primary: oklch(0.386 0.076 233.971); /* #0b4a66 */
+    --sidebar-primary-foreground: oklch(1 0 0);
     --sidebar-accent: oklch(0.93 0 0);
     --sidebar-accent-foreground: oklch(0.145 0 0);
     --sidebar-border: oklch(0.922 0 0);
@@ -113,8 +114,9 @@
     /* Lifted to blue-400 so primary text, tinted badges and progress fills clear WCAG AA on the
        dark card; no single blue does that and also carries near-white text, so fills take navy.
        The navy is deep enough to survive the translucent bg-primary/80 hover over the canvas. */
-    --primary: oklch(0.707 0.165 254.624);
-    --primary-foreground: oklch(0.19 0.06 267.935);
+    /* Nimbus: Halo "Lagoon" light stop #33b5e5 on dark, lagoon night #05141c text */
+    --primary: oklch(0.725 0.128 228.067); /* #33b5e5 */
+    --primary-foreground: oklch(0.182 0.027 232.689); /* #05141c */
     --secondary: oklch(0.274 0.006 286.033);
     --secondary-foreground: oklch(0.985 0 0);
     --muted: oklch(0.269 0 0);
@@ -151,8 +153,8 @@
     --slice-10: var(--color-orange-500);
     --sidebar: oklch(0.16 0 0);
     --sidebar-foreground: oklch(0.985 0 0);
-    --sidebar-primary: oklch(0.623 0.214 259.815);
-    --sidebar-primary-foreground: oklch(0.97 0.014 254.604);
+    --sidebar-primary: oklch(0.725 0.128 228.067); /* #33b5e5 */
+    --sidebar-primary-foreground: oklch(0.182 0.027 232.689); /* #05141c */
     --sidebar-accent: oklch(0.32 0 0);
     --sidebar-accent-foreground: oklch(0.985 0 0);
     --sidebar-border: oklch(1 0 0 / 8%);
